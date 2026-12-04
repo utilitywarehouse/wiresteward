@@ -104,7 +104,7 @@ resource "aws_instance" "peer" {
 
   root_block_device {
     volume_type = "gp3"
-    volume_size = "10"
+    volume_size = "20"
   }
 
   credit_specification {
